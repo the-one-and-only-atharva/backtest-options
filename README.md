@@ -1,19 +1,26 @@
 # backtest-options
 
+[![PyPI version](https://img.shields.io/pypi/v/backtest-options)](https://pypi.org/project/backtest-options/)
+[![Python versions](https://img.shields.io/pypi/pyversions/backtest-options)](https://pypi.org/project/backtest-options/)
+[![License: MIT](https://img.shields.io/github/license/the-one-and-only-atharva/backtest-options)](https://github.com/the-one-and-only-atharva/backtest-options/blob/main/LICENSE)
+
 A backtesting library built for researchers. Put the focus back on backtesting.
 
 *Currently only supports backtests for options strategies on Nifty Index Options (India)*
 
 ## Quickstart
 
-Install from the repo root:
+Install from [PyPI](https://pypi.org/project/backtest-options/) (requires Python 3.11+):
 
 ```bash
-pip install -e .
-pip install -e ".[dev]"  # includes pytest
+pip install backtest-options
 ```
 
-Or install dependencies only with `pip install -r requirements.txt`.
+For local development from a clone of the repo:
+
+```bash
+pip install -e ".[dev]"  # includes pytest
+```
 
 Point `NiftyParquetData` at a `data/` directory containing `spot/` and `options/` Parquet files and run a strategy:
 
@@ -135,12 +142,12 @@ bt.format_table(table, title="Q1 2024 Strategy Comparison")
 
 ## Example notebooks
 
-- [01_data_and_option_chains.ipynb](examples/01_data_and_option_chains.ipynb): loading Parquet chains, weekly vs. monthly expiries, strike/delta lookups, historical lot sizes, and spot series
-- [02_first_backtest_and_results.ipynb](examples/02_first_backtest_and_results.ipynb): running a `ShortStrangle` with NSE defaults, reading `BacktestResult` tables and Plotly charts, and comparing realistic vs. frictionless runs
-- [03_strategies_and_composition.ipynb](examples/03_strategies_and_composition.ipynb): single-leg primitives, `+` leg composition, `CalendarSpread`, `StrategyBook`, and `compare_strategies`
-- [04_signals_and_regime_filtering.ipynb](examples/04_signals_and_regime_filtering.ipynb): lagged daily regime gates and exits, combined volatility/trend filters, and intraday signals
-- [05_risk_management_sizing_and_custom_strategies.ipynb](examples/05_risk_management_sizing_and_custom_strategies.ipynb): trailing profit locks, `india_nifty_calendar` event pauses, `lots="auto"` SPAN+ELM sizing, `size_fn`, custom `BaseStrategy` subclasses, and delta-drift adjustments
-- [06_validation_and_avoiding_overfitting.ipynb](examples/06_validation_and_avoiding_overfitting.ipynb): `sharpe_ci`, `psr`, multiple-testing `dsr`, `walk_forward_splits`, and CSV exports
+- [01_data_and_option_chains.ipynb](https://github.com/the-one-and-only-atharva/backtest-options/blob/main/examples/01_data_and_option_chains.ipynb): loading Parquet chains, weekly vs. monthly expiries, strike/delta lookups, historical lot sizes, and spot series
+- [02_first_backtest_and_results.ipynb](https://github.com/the-one-and-only-atharva/backtest-options/blob/main/examples/02_first_backtest_and_results.ipynb): running a `ShortStrangle` with NSE defaults, reading `BacktestResult` tables and Plotly charts, and comparing realistic vs. frictionless runs
+- [03_strategies_and_composition.ipynb](https://github.com/the-one-and-only-atharva/backtest-options/blob/main/examples/03_strategies_and_composition.ipynb): single-leg primitives, `+` leg composition, `CalendarSpread`, `StrategyBook`, and `compare_strategies`
+- [04_signals_and_regime_filtering.ipynb](https://github.com/the-one-and-only-atharva/backtest-options/blob/main/examples/04_signals_and_regime_filtering.ipynb): lagged daily regime gates and exits, combined volatility/trend filters, and intraday signals
+- [05_risk_management_sizing_and_custom_strategies.ipynb](https://github.com/the-one-and-only-atharva/backtest-options/blob/main/examples/05_risk_management_sizing_and_custom_strategies.ipynb): trailing profit locks, `india_nifty_calendar` event pauses, `lots="auto"` SPAN+ELM sizing, `size_fn`, custom `BaseStrategy` subclasses, and delta-drift adjustments
+- [06_validation_and_avoiding_overfitting.ipynb](https://github.com/the-one-and-only-atharva/backtest-options/blob/main/examples/06_validation_and_avoiding_overfitting.ipynb): `sharpe_ci`, `psr`, multiple-testing `dsr`, `walk_forward_splits`, and CSV exports
 
 ## Built in strategies
 
