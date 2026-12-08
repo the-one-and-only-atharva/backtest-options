@@ -1,0 +1,11 @@
+arch
+great-tables
+ml4t-diagnostic
+numpy
+pandas
+plotly
+polars
+py_vollib_vectorized
+pydantic>=2.0
+tabulate
+tsdownsample

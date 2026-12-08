@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "backtest-options"
+version = "0.1.0"
+description = "Nifty 50 options backtesting framework built on local 1-minute Parquet option chains."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "arch",
+    "great-tables",
+    "ml4t-diagnostic",
+    "numpy",
+    "pandas",
+    "plotly",
+    "polars",
+    "py_vollib_vectorized",
+    "pydantic>=2.0",
+    "tabulate",
+    "tsdownsample",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+backtest_options = ["events.json", "py.typed"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
