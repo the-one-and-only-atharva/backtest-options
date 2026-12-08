@@ -2,7 +2,7 @@
 
 from types import ModuleType as _ModuleType
 
-__version__ = "0.1.0"
+__version__ = "0.1.0.post1"
 
 from .analytics import (
     bootstrap_sharpe_ci,
