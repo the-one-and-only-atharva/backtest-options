@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "backtest-options"
-version = "0.1.0.post1"
+version = "0.1.1"
 description = "Nifty 50 options backtesting framework built on local 1-minute Parquet option chains."
 readme = "README.md"
 license = "MIT"
